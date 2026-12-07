@@ -4,7 +4,7 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } fr
 import { createPortal } from "react-dom";
 import { useQuery } from "@tanstack/react-query";
 import { useTranslations } from "next-intl";
-import { ArrowDown, ArrowLeftRight, ChevronLeft, Clock, IndianRupee, Maximize2, Menu, Mic, Minimize2, Package, PanelLeft, Plus, Sparkles, TrendingUp, Users, X } from "lucide-react";
+import { AlarmClock, ArrowDown, ArrowLeftRight, ChevronLeft, Clock, IndianRupee, Maximize2, Menu, Mic, Minimize2, Package, PanelLeft, Plus, Sparkles, Target, TrendingUp, Users, X } from "lucide-react";
 import Link from "next/link";
 import { api, streamAssistantChat, type AssistantMessage } from "@/lib/api";
 import { useAuthStore } from "@/lib/auth-store";
@@ -34,6 +34,8 @@ const SUGGESTIONS = [
   { key: "staff", icon: Users },
   { key: "stock", icon: Package },
   { key: "profit", icon: IndianRupee },
+  { key: "late", icon: AlarmClock },
+  { key: "plan", icon: Target },
 ] as const;
 
 export function AssistantChat() {
