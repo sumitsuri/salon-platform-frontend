@@ -3149,7 +3149,9 @@
         "busy": "Which branches are stretched or idle, and what should I do?",
         "staff": "Who are my top performers this month?",
         "stock": "Which products are running low?",
-        "profit": "Show me profit and loss for this month"
+        "profit": "Show me profit and loss for this month",
+        "late": "Who is late most often, and what does it cost us in sales?",
+        "plan": "Make a plan to reach this month's targets and track it daily"
       }
     },
     "forecast": {
